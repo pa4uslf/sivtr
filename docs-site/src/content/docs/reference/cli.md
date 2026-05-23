@@ -97,7 +97,7 @@ Common options:
 | --- | --- |
 | `--ansi` | Copy ANSI-decorated text when available |
 | `--pick` | Open the interactive picker |
-| `--print` | Print copied text after copying |
+| `--print` | Print selected text to stdout instead of copying to clipboard |
 | `--regex <PATTERN>` | Keep lines matching regex |
 | `--lines <SPEC>` | Keep selected 1-based lines |
 

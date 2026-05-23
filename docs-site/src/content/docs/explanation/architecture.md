@@ -92,13 +92,13 @@ session log -> render entries -> parse::parse_lines -> Buffer -> command block s
 Copy mode:
 
 ```text
-session log -> SessionEntry list -> command blocks -> selector -> filters -> clipboard
+session log -> SessionEntry list -> command blocks -> selector -> filters -> clipboard/stdout
 ```
 
 Codex copy:
 
 ```text
-~/.codex/sessions -> current cwd match -> parsed blocks -> selector -> filters -> clipboard
+~/.codex/sessions -> current cwd match -> parsed blocks -> selector -> filters -> clipboard/stdout
 ```
 
 ## Design boundary

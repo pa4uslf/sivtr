@@ -180,7 +180,8 @@ such as `2:8` or `1,3,8:12`, then use `Enter`, `i`, `o`, `y`, or `c`. Press
 Quick one-line checks:
 
 - dialogue/session picker flow: `sivtr copy codex --pick`
-- Linux clipboard hold fallback (after recording at least one shell command block): `SIVTR_LINUX_CLIPBOARD_HOLD_MS=500 sivtr copy out --print`
+- non-interactive Codex output: `sivtr copy codex out --print`
+- Linux clipboard hold fallback (after recording at least one shell command block): `SIVTR_LINUX_CLIPBOARD_HOLD_MS=500 sivtr copy out`
 
 Progress commentary is filtered by default, so `sivtr copy codex out` returns the final assistant reply instead of intermediate status updates.
 

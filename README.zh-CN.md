@@ -161,7 +161,7 @@ sivtr copy codex        # 最近一轮用户消息 + 助手回复
 sivtr copy codex --session 2
 sivtr copy codex --session 019df7fb
 sivtr copy codex out    # 最近助手回复
-sivtr copy codex out --session 2 --print
+sivtr copy codex out --session 2 --print # 打印到 stdout，不写剪贴板
 sivtr copy codex in     # 最近用户消息
 sivtr copy codex tool   # 最近工具输出
 sivtr copy codex all    # 整个解析后的会话
@@ -170,6 +170,8 @@ sivtr copy codex --pick # 浏览本地和共享镜像会话
 sivtr copy codex all --max-blocks 0
 sivtr copy codex all --max-blocks 10000
 ```
+
+`--print` 适合非交互 shell 和 agent 工作流：它只打印选中文本，不写入剪贴板。
 
 在 workspace picker 里，`i`、`o`、`y`、`c` 分别复制当前
 input/question、output/answer、整段 block 和裸命令。如果只想复制部分内容行，

@@ -92,13 +92,13 @@ session log -> render entries -> parse::parse_lines -> Buffer -> command block s
 复制模式：
 
 ```text
-session log -> SessionEntry list -> command blocks -> selector -> filters -> clipboard
+session log -> SessionEntry list -> command blocks -> selector -> filters -> clipboard/stdout
 ```
 
 Codex 复制：
 
 ```text
-~/.codex/sessions -> current cwd match -> parsed blocks -> selector -> filters -> clipboard
+~/.codex/sessions -> current cwd match -> parsed blocks -> selector -> filters -> clipboard/stdout
 ```
 
 ## 设计边界

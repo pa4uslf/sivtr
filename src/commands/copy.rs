@@ -1013,13 +1013,12 @@ fn finish_copy(text: String, print_full: bool, success_message: String) -> Resul
         return Ok(());
     }
 
-    sivtr_core::export::clipboard::copy_to_clipboard(&text)?;
-
     if print_full {
-        for line in text.lines() {
-            eprintln!("  {line}");
-        }
+        println!("{text}");
+        return Ok(());
     }
+
+    sivtr_core::export::clipboard::copy_to_clipboard(&text)?;
 
     eprintln!("{success_message}");
     Ok(())

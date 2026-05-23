@@ -62,6 +62,7 @@ sivtr copy 2..4 --print
 ```
 
 Selectors are relative to the newest block. `1` means the latest command block, `2` means the one before it, and `2..4` means a recent range.
+Use `--print` when you want stdout output instead of clipboard writes.
 
 ## 5. Copy Codex output
 

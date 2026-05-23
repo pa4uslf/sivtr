@@ -97,7 +97,7 @@ sivtr copy [MODE] [SELECTOR] [OPTIONS]
 | --- | --- |
 | `--ansi` | 可用时复制带 ANSI 装饰的文本 |
 | `--pick` | 打开交互式选择器 |
-| `--print` | 复制后打印文本 |
+| `--print` | 将选中文本打印到 stdout，不写入剪贴板 |
 | `--regex <PATTERN>` | 只保留匹配正则的行 |
 | `--lines <SPEC>` | 只保留 1-based 行范围 |
 

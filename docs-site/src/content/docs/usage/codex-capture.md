@@ -57,7 +57,7 @@ sivtr copy codex tool --regex error
 sivtr copy codex all --lines 1:40
 ```
 
-Use `--print` to inspect the copied text:
+Use `--print` to inspect selected text without touching the clipboard:
 
 ```bash
 sivtr copy codex out --print

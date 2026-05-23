@@ -452,7 +452,7 @@ pub struct CopyCommonArgs {
     #[arg(long)]
     pub pick: bool,
 
-    /// Print the copied text after copying
+    /// Print selected text to stdout instead of copying to clipboard
     #[arg(long)]
     pub print: bool,
 

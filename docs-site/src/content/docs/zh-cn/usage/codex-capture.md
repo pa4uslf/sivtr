@@ -57,7 +57,7 @@ sivtr copy codex tool --regex error
 sivtr copy codex all --lines 1:40
 ```
 
-用 `--print` 检查复制的文本：
+用 `--print` 检查选中文本且不写入剪贴板：
 
 ```bash
 sivtr copy codex out --print

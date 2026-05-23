@@ -42,15 +42,15 @@ sivtr copy in 2..4
 
 `1` is the latest block. `2` is the previous block. `2..4` selects several recent blocks.
 
-## Print after copying
+## Print only
 
-Use `--print` to see what was copied:
+Use `--print` to inspect selected text without touching the clipboard:
 
 ```bash
 sivtr copy out --print
 ```
 
-The text is still copied to the clipboard.
+This is useful in non-interactive shells and agent workflows.
 
 ## Preserve ANSI
 
